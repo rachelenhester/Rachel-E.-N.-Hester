@@ -16,7 +16,7 @@ My particular species of interest are *Elgaria multicarinata*, the Southern Alli
 
 [![](images/ElgariamulticarinataGaryNafisCalHerps1.jpg){style=".caption{    text-align: center; }" fig-align="center" width="466"}](https://californiaherps.com/lizards/pages/e.multicarinata.html)
 
-#### Elgaria multicarinata, photo credits to Gary Nafis of CalHerps 
+#### Elgaria multicarinata, photo credits to Gary Nafis of CalHerps
 
 ### My Thesis Research
 
@@ -36,4 +36,4 @@ I am analyzing a Maximum Entropy model generated using iNaturalist location data
 
 ### Other Academics
 
-I'm currently taking a Scientific Writing and Advanced R class.
+Just thesis work for now!

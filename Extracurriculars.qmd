@@ -7,7 +7,7 @@ include-after-body: "Footer.Rhtml"
 ### Jobs/Volunteering
 
 I am currently a TA for BIO2350, Human Physiology, and a Graduate Student Assistant at the CPP Vivarium.\
-In the past I have taught BIO1150L, Basic Biology, and Bio1220L, Foundations of Biology: Ecology, Evolution, and Biodiversity.\
+In the past I have taught BIO1150L, Basic Biology, and BIO1220L, Foundations of Biology: Ecology, Evolution, and Biodiversity.\
 I was previously a grader for BIO3250, Principles of Ecology.
 
 Current Animal Keeper Volunteer at the OC Zoo.
