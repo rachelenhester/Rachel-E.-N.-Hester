@@ -32,7 +32,7 @@
     "href": "CV.html",
     "title": "CV",
     "section": "",
-    "text": "Work in progress! \n\n\n\n\n Back to top"
+    "text": "Work in progress! {.center width = “100%” height = “800px”}\n{.center width = “100%” height = “800px”}\n\n\n\n Back to top"
   },
   {
     "objectID": "ForFunsies.html",

@@ -4,6 +4,6 @@ format: html
 include-after-body: "Footer.Rhtml"
 ---
 Work in progress!
-![](Hester_CV_Dec_2026FORWEBSITE.pdf){}
+![](Hester_CV_Dec_2026FORWEBSITE.pdf){.center width = "100%" height = "800px"}
 
-![](Rachel_Hester_General_Resume_December_2026FORWEBSITE.pdf){}
+![](Rachel_Hester_General_Resume_December_2026FORWEBSITE.pdf){.center width = "100%" height = "800px"}
